@@ -1,6 +1,6 @@
 <a href="https://github.com/astrodud-rohan/astrodud-rohan">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./profileLightMode.svg?v=1796994247">
-    <img alt="Rohan Mukherjee's GitHub Profile README" src="./profileDarkMode.svg?v=1796994247">
+    <source media="(prefers-color-scheme: light)" srcset="./profileLightMode.svg?v=1797081156">
+    <img alt="Rohan Mukherjee's GitHub Profile README" src="./profileDarkMode.svg?v=1797081156">
   </picture>
 </a>
